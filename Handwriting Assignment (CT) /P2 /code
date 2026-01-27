@@ -18,13 +18,11 @@ public class Main {
 
         Test obj = new Test();
 
-        System.out.println(Test.x);     // correct
-        Test.show();                   // correct
+        System.out.println(Test.x);     
+        Test.show();                   
 
-        System.out.println(obj.x);     // allowed (but warning)
-        obj.show();                    // allowed (but bad practice)
-
-        // obj.y = 30;   ❌ ERROR (final variable)
+        System.out.println(obj.x);     
+        obj.show();                    
 
         obj.display();                // ok
     }
