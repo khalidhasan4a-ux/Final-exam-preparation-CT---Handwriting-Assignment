@@ -1,0 +1,18 @@
+Types of Variables in Java
+Java mainly has:
+1. Class variables (static variables)
+2. Instance variables
+3. Local variables
+
+| Feature       | Class Variable     | Instance Variable      | Local Variable    |
+| ------------- | ------------------ | ---------------------- | ----------------- |
+| Keyword       | static             | none                   | none              |
+| Scope         | Whole class        | Object                 | Method/block      |
+| Memory        | Method area        | Heap                   | Stack             |
+| Default value | Yes                | Yes                    | No                |
+| Lifetime      | Until program ends | Until object destroyed | Until method ends |
+| Access        | ClassName.variable | Object.variable        | Inside block      |
+
+
+Significance of this Keyword
+Definition: this refers to current object.
