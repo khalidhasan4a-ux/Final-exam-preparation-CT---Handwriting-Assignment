@@ -1,0 +1,42 @@
+1. Local Variable
+
+Declared inside a method or block.
+
+Example:
+
+void show() {
+    int a = 10;   // local variable
+}
+
+
+2. Instance Variable
+
+Declared inside class but outside method (without static).
+
+Example:
+class Test {
+    int b = 20;   // instance variable
+}
+
+
+3. Class Variable (Static)
+
+Declared with static.
+
+Example:
+class Test {
+    static int c = 30;   // class variable
+}
+
+
+
+| Type     | Declared | Memory      | Belongs To | Default |
+| -------- | -------- | ----------- | ---------- | ------- |
+| Local    | Method   | Stack       | Method     | ❌       |
+| Instance | Class    | Heap        | Object     | ✔       |
+| Static   | Class    | Method Area | Class      | ✔       |
+
+
+
+
+
