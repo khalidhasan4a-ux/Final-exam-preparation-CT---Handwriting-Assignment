@@ -1,0 +1,6 @@
+| Modifier  | Same Class | Same Package | Subclass (diff package) | Everywhere |
+| --------- | ---------- | ------------ | ----------------------- | ---------- |
+| public    | ✔          | ✔            | ✔                       | ✔          |
+| protected | ✔          | ✔            | ✔                       | ❌          |
+| default   | ✔          | ✔            | ❌                       | ❌          |
+| private   | ✔          | ❌            | ❌                       | ❌          |
