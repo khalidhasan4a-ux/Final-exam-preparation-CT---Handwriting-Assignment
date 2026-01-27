@@ -1,0 +1,3 @@
+What Happens When a Subclass Overrides a Method?
+
+At runtime, Java decides which method to call based on the object type, not the reference type.
