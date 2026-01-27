@@ -1,0 +1,16 @@
+static
+
+Belongs to the class.
+
+→ Only one copy shared by all objects.
+→ Can be accessed using ClassName.member.
+
+static
+
+Means cannot be changed / overridden.
+
+final variable → value cannot change
+
+final method → cannot be overridden
+
+final class → cannot be inherited
