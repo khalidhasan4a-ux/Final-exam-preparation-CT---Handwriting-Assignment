@@ -1,0 +1,58 @@
+import java.util.Scanner;
+
+public class PalindromeCheck {
+
+    static boolean isNumberPalindrome(int num) {
+
+        int temp = num, rev = 0;
+
+        while (temp > 0) {
+            rev = rev * 10 + temp % 10;
+            temp /= 10;
+        }
+
+        return rev == num;
+    }
+
+    static boolean isStringPalindrome(String s) {
+
+        String rev = "";
+
+        for (int i = s.length() - 1; i >= 0; i--) {
+            rev += s.charAt(i);
+        }
+
+        return s.equals(rev);
+    }
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter 1 for Number, 2 for String:");
+        int choice = sc.nextInt();
+
+        if (choice == 1) {
+
+            System.out.print("Enter number: ");
+            int n = sc.nextInt();
+
+            if (isNumberPalindrome(n))
+                System.out.println("Palindrome Number");
+            else
+                System.out.println("Not Palindrome");
+
+        } else {
+
+            System.out.print("Enter string: ");
+            String s = sc.next();
+
+            if (isStringPalindrome(s))
+                System.out.println("Palindrome String");
+            else
+                System.out.println("Not Palindrome");
+        }
+
+        sc.close();
+    }
+}
