@@ -1,0 +1,7 @@
+| Feature    | Static      | Non-Static |
+| ---------- | ----------- | ---------- |
+| Belongs to | Class       | Object     |
+| Memory     | Method area | Heap       |
+| Copies     | One         | Many       |
+| Access     | Class name  | Object     |
+| Created    | Once        | Per object |
