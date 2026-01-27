@@ -1,0 +1,16 @@
+What is an Access Modifier?
+
+An access modifier in Java controls the visibility (accessibility) of classes, variables, methods, and constructors.
+
+It decides from where a member can be accessed.
+
+Java provides:
+
+public
+
+private
+
+protected
+
+default (no keyword)
+
