@@ -1,0 +1,9 @@
+| Feature         | static           | final                 |
+| --------------- | ---------------- | --------------------- |
+| Purpose         | Belongs to class | Prevents modification |
+| Memory          | Single copy      | Normal                |
+| Variable        | Shared           | Constant              |
+| Method          | Class method     | Cannot override       |
+| Class           | ❌               | Cannot inherit        |
+| Changes allowed | Yes              | No                    |
+| Accessed by     | Class name       | Object/class          |
