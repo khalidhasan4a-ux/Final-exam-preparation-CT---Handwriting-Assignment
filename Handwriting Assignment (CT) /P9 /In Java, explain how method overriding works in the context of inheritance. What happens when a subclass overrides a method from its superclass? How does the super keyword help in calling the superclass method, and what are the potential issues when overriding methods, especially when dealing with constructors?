@@ -1,0 +1,9 @@
+Method overriding happens when a subclass provides its own implementation of a method that already exists in its superclass, with:
+
+Same method name
+
+Same parameter list
+
+Same return type (or covariant)
+
+This is used to achieve runtime polymorphism.
